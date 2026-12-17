@@ -30,6 +30,9 @@ try {
     // El contenedor de build a veces no alcanza MySQL; el schema ya existe en prod.
     console.log("[build] WARN: db push sin conexion, se continua con el build");
   }
+  // Hostinger inicia Next.js directamente y no siempre ejecuta `npm start`.
+  // Sembrar aquí garantiza que el primer administrador exista en producción.
+  execSync("npx tsx prisma/seed.ts", { stdio: "inherit" });
   execSync("npx next build --webpack", { stdio: "inherit" });
   console.log("[build] OK");
 } finally {
