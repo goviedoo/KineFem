@@ -1,0 +1,94 @@
+// KineFem Chile — base de datos SQLite (dev) exportable a MySQL Hostinger.
+// Para producción: cambiar provider a "mysql" y DATABASE_URL a mysql://...
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Contact {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  phone     String?
+  message   String
+  consent   Boolean  @default(false)
+  source    String   @default("contacto")
+  createdAt DateTime @default(now())
+
+  @@map("contacts")
+  @@index([createdAt])
+}
+
+model Appointment {
+  id            String   @id @default(cuid())
+  name          String
+  email         String
+  phone         String
+  date          String // YYYY-MM-DD (hora local de Chile)
+  time          String // HH:mm (hora local de Chile)
+  service       String
+  modality      String   @default("Presencial en Providencia")
+  comuna        String?
+  message       String?
+  consent       Boolean  @default(false)
+  status        String   @default("pending") // pending | confirmed | cancelled
+  notes         String?
+  googleEventId String?
+  updatedAt     DateTime @updatedAt
+  updatedBy     String?
+  createdAt     DateTime @default(now())
+
+  @@map("appointments")
+  @@index([date, time])
+  @@index([status])
+}
+
+model AdminUser {
+  id                 String   @id @default(cuid())
+  username           String   @unique
+  password           String
+  name               String?
+  role               String   @default("superadmin")
+  mustChangePassword Boolean  @default(true)
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  @@map("admin_users")
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  action    String
+  targetId  String?
+  detail    String?
+  createdAt DateTime @default(now())
+
+  @@map("audit_logs")
+}
+
+model Consent {
+  id        String   @id @default(cuid())
+  email     String
+  type      String // privacy | marketing | whatsapp
+  granted   Boolean
+  ip        String?
+  userAgent String?
+  createdAt DateTime @default(now())
+
+  @@map("consents")
+}
+
+model Subscriber {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  consent   Boolean  @default(true)
+  createdAt DateTime @default(now())
+
+  @@map("subscribers")
+}

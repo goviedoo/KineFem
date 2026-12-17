@@ -1,0 +1,36 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# env y secretos (NUNCA commitear)
+.env
+.env.local
+.env.*.local
+
+# base de datos local
+*.db
+*.db-journal
+/prisma/dev.db
+/dev.db
+
+# tests
+/coverage
+/playwright-report
+/test-results
+/blob-report
+
+# logs / sistema
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+tsconfig.tsbuildinfo
