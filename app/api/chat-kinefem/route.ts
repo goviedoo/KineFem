@@ -134,7 +134,7 @@ ${contexto || "No se encontró información específica para esta consulta."}
 
 DATOS CLAVE:
 - Dirección: Av. Nueva Providencia 2250, Providencia (metro Los Leones).
-- WhatsApp: +56 9 3370 9683 · Correo: kinefemchile@gmail.com
+- WhatsApp: +56 9 3370 9683 · Correo: giannioviedoo@gmail.com
 - Horario: lunes a viernes 9:00 a 19:00; sábado 9:00 a 18:00; domingo cerrado.
 - Modalidades: presencial en Providencia, a domicilio (varias comunas de Santiago y V Región) y online.
 - Agenda online: sección "Agendar hora" del sitio (/agendamiento), sesiones de 60 minutos, sujeta a confirmación del equipo.

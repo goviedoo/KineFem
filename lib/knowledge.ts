@@ -288,7 +288,7 @@ export const KB: KbEntry[] = [
       "boleta",
     ],
     resumen:
-      "KineFem Chile trabaja con todas las isapres: puedes solicitar el reembolso de tus atenciones según la cobertura de tu plan (Banmédica, Colmena, Consalud, Cruz Blanca, Esencial, Nueva Masvida y Vida Tres, entre otras). No hay valores publicados en el sitio: el valor de la atención y los detalles de la boleta se informan al coordinar tu hora por WhatsApp (+56 9 3370 9683) o al correo kinefemchile@gmail.com. No inventes precios ni porcentajes de cobertura.",
+      "KineFem Chile trabaja con todas las isapres: puedes solicitar el reembolso de tus atenciones según la cobertura de tu plan (Banmédica, Colmena, Consalud, Cruz Blanca, Esencial, Nueva Masvida y Vida Tres, entre otras). No hay valores publicados en el sitio: el valor de la atención y los detalles de la boleta se informan al coordinar tu hora por WhatsApp (+56 9 3370 9683) o al correo giannioviedoo@gmail.com. No inventes precios ni porcentajes de cobertura.",
   },
   {
     id: "agendamiento",
@@ -395,7 +395,7 @@ export const KB: KbEntry[] = [
       "como llegar",
     ],
     resumen:
-      "Puedes contactar a KineFem Chile por WhatsApp al +56 9 3370 9683, por correo a kinefemchile@gmail.com o mediante el formulario de contacto del sitio (ruta /contacto). Consulta presencial: Av. Nueva Providencia 2250, Providencia, a pasos del metro Los Leones. Redes sociales: @kinefemchile en Instagram, KinefemChile en Facebook y kinefemchile en YouTube. Por el formulario público evita enviar diagnósticos, exámenes u otros antecedentes de salud sensibles; este canal no atiende urgencias.",
+      "Puedes contactar a KineFem Chile por WhatsApp al +56 9 3370 9683, por correo a giannioviedoo@gmail.com o mediante el formulario de contacto del sitio (ruta /contacto). Consulta presencial: Av. Nueva Providencia 2250, Providencia, a pasos del metro Los Leones. Redes sociales: @kinefemchile en Instagram, KinefemChile en Facebook y kinefemchile en YouTube. Por el formulario público evita enviar diagnósticos, exámenes u otros antecedentes de salud sensibles; este canal no atiende urgencias.",
   },
   {
     id: "servicios",

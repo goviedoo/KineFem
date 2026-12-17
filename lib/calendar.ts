@@ -127,7 +127,7 @@ export async function createGoogleEvent(appt: GoogleEventInput): Promise<{ id: s
       `Modalidad: ${appt.modality}${appt.comuna ? ` (${appt.comuna})` : ""}`,
       appt.message ? `Mensaje: ${appt.message}` : "",
       "",
-      `Contacto KineFem: kinefemchile@gmail.com · WhatsApp +56 9 3370 9683`,
+      `Contacto KineFem: giannioviedoo@gmail.com · WhatsApp +56 9 3370 9683`,
     ]
       .filter(Boolean)
       .join("\n");

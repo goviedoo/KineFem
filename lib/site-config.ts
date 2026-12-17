@@ -6,7 +6,7 @@ export const siteConfig = {
     "Kinesiología integral para la mujer y la familia en Providencia, a domicilio y online: piso pélvico, embarazo, postparto, rehabilitación física, kinesiología respiratoria, adulto mayor, estimulación temprana, dermatofuncional y masoterapia.",
   phone: "+56933709683",
   phoneDisplay: "+56 9 3370 9683",
-  email: "kinefemchile@gmail.com",
+  email: "giannioviedoo@gmail.com",
   address: "Av. Nueva Providencia 2250",
   commune: "Providencia",
   region: "Región Metropolitana",

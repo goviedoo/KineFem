@@ -9,7 +9,7 @@ function esc(s: string): string {
 }
 
 function notifyAddress(): string {
-  return (process.env.APPOINTMENT_NOTIFY_EMAIL || "kinefemchile@gmail.com").trim();
+  return (process.env.APPOINTMENT_NOTIFY_EMAIL || "giannioviedoo@gmail.com").trim();
 }
 
 function getTransport() {
@@ -91,7 +91,7 @@ export function buildAppointmentEmailHtml(appt: AppointmentEmailInput): string {
           : ""
       }
       <p style="margin:0 0 12px;font-size:14px">Si necesitas reprogramar o cancelar, escríbenos por WhatsApp al <a href="https://wa.me/56933709683" style="color:#53219d">+56 9 3370 9683</a> con al menos 24 horas de anticipación.</p>
-      <p style="${BRAND_FOOTER}">KineFem Chile · Av. Nueva Providencia 2250, Providencia, Santiago · kinefemchile@gmail.com<br/>Este correo se envía por tu solicitud de hora en nuestro sitio web. No compartas información clínica sensible por correo.</p>
+      <p style="${BRAND_FOOTER}">KineFem Chile · Av. Nueva Providencia 2250, Providencia, Santiago · giannioviedoo@gmail.com<br/>Este correo se envía por tu solicitud de hora en nuestro sitio web. No compartas información clínica sensible por correo.</p>
     </div>
   </div>`;
 }
@@ -110,7 +110,7 @@ export function buildAppointmentEmailText(appt: AppointmentEmailInput): string {
     appt.eventLink ? `Ver en Google Calendar: ${appt.eventLink}` : "",
     "",
     "Para reprogramar o cancelar: WhatsApp +56 9 3370 9683 (aviso con 24 h de anticipación).",
-    "KineFem Chile · Av. Nueva Providencia 2250, Providencia · kinefemchile@gmail.com",
+    "KineFem Chile · Av. Nueva Providencia 2250, Providencia · giannioviedoo@gmail.com",
   ]
     .filter(Boolean)
     .join("\n");
@@ -209,7 +209,7 @@ export async function sendNewsletterWelcome(email: string): Promise<boolean> {
         <div style="padding:24px;color:#4a4258;font-size:15px;line-height:1.65">
           <p style="margin:0 0 12px">Ya estás en nuestra lista para recibir consejos de salud, novedades y actividades de KineFem Chile.</p>
           <p style="margin:0 0 12px">Puedes darte de baja cuando quieras respondiendo a este correo. No enviamos diagnósticos ni pedimos antecedentes de salud.</p>
-          <p style="${BRAND_FOOTER}">KineFem Chile · Av. Nueva Providencia 2250, Providencia · kinefemchile@gmail.com</p>
+          <p style="${BRAND_FOOTER}">KineFem Chile · Av. Nueva Providencia 2250, Providencia · giannioviedoo@gmail.com</p>
         </div>
       </div>`,
       text: "Gracias por suscribirte al boletín de KineFem Chile. Puedes darte de baja cuando quieras respondiendo a este correo.",
